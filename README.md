@@ -1,114 +1,134 @@
 # 👋 Hi, I'm Arman
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1200&color=6366F1&center=true&vCenter=true&width=900&lines=AI-Driven+Software+Architecture;Cloud-Native+Enterprise+Solutions;Generative+AI+%26+Intelligent+Systems;Distributed+Systems+%26+System+Design](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=26\&pause=1200\&color=6366F1\&center=true\&vCenter=true\&width=900\&lines=AI-Driven+Software+Architecture;Cloud-Native+Enterprise+Solutions;Generative+AI+%26+Intelligent+Systems;Distributed+Systems+%26+System+Design)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1200&color=818CF8&center=true&vCenter=true&width=850&lines=AI-Driven+Software+Architect;Cloud-Native+Enterprise+Solutions;Generative+AI+%26+Intelligent+Systems;Distributed+Systems+%26+System+Design" alt="Typing SVG" />
 
-\<br/>
+<br/>
 
-**AI-Driven Software Architect | Cloud-Native Solutions | Enterprise AI Engineering | Distributed Systems**
+### Software Architect | AI Engineering | Cloud-Native Systems
 
-\<br/>\<br/>
+Designing intelligent, scalable, and resilient enterprise software systems.
 
-\<img src="[https://img.shields.io/badge/Software_Architecture-6366F1?style=for-the-badge&logo=blueprint&logoColor=white](https://img.shields.io/badge/Software_Architecture-6366F1?style=for-the-badge\&logo=blueprint\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Artificial_Intelligence-0EA5E9?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-0EA5E9?style=for-the-badge\&logo=openai\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Cloud_Architecture-0F766E?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud_Architecture-0F766E?style=for-the-badge\&logo=icloud\&logoColor=white)" />
+<br/>
 
-\</div>
+<img src="https://img.shields.io/badge/Software_Architecture-6366F1?style=for-the-badge&logo=blueprint&logoColor=white" />
+<img src="https://img.shields.io/badge/Artificial_Intelligence-0EA5E9?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloud_Native-0F766E?style=for-the-badge&logo=icloud&logoColor=white" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Software Architect** focused on designing and building intelligent, scalable, and cloud-native enterprise software solutions.
+I'm a **Software Architect** passionate about designing and engineering intelligent, scalable, and cloud-native enterprise solutions.
 
-My engineering background combines software architecture, enterprise application development, backend and frontend engineering, and distributed systems.
+My engineering background spans:
 
-My current professional direction is centered around the intersection of **Artificial Intelligence, Cloud Computing, and Software Architecture**.
+- Enterprise Software Architecture
+- Backend & Frontend Engineering
+- Distributed Systems
+- Cloud-Native Application Development
+- System Design & Architecture
 
-I'm particularly interested in architecting systems that bring AI capabilities into enterprise environments while maintaining scalability, reliability, security, and long-term maintainability.
+My current professional focus is at the intersection of **Artificial Intelligence, Cloud Computing, and Modern Software Architecture**.
 
-I enjoy working across the software architecture lifecycle — from system design and architectural decisions to engineering implementation and production-ready solutions.
+I am particularly interested in bringing AI capabilities into enterprise environments through well-designed, scalable, secure, and maintainable software architectures.
+
+I believe great engineering is about more than writing code — it's about making the right architectural decisions.
 
 ---
 
 ## 🧠 Core Expertise
 
-\<div align="center">
+<div align="center">
 
-| Area                       | Focus                                   |
-| :------------------------- | :-------------------------------------- |
-| 🏗️ Software Architecture  | Enterprise Architecture, System Design  |
-| 🤖 Artificial Intelligence | AI Engineering, Intelligent Systems     |
-| ☁️ Cloud Architecture      | Cloud-Native & Scalable Solutions       |
-| 🧬 Generative AI           | LLM-Based Applications & AI Integration |
-| 🌐 Distributed Systems     | Microservices, Scalability & Resilience |
+| Domain | Focus Areas |
+|:---|:---|
+| 🏗️ **Software Architecture** | Enterprise Architecture, System Design |
+| 🤖 **Artificial Intelligence** | AI Engineering, Intelligent Systems |
+| 🧬 **Generative AI** | LLM Applications, AI Integration |
+| ☁️ **Cloud Architecture** | Cloud-Native, Scalable Platforms |
+| 🌐 **Distributed Systems** | Microservices, Resilience, Scalability |
+| ⚙️ **Enterprise Engineering** | Maintainability, Reliability, Security |
 
-\</div>
+</div>
 
 ---
 
 ## 🤖 AI & Generative AI
 
-Exploring the architecture and engineering of intelligent software systems.
+Exploring the architecture and engineering of next-generation intelligent software systems.
 
-**Areas of Focus**
+**Areas of Interest**
 
-- Artificial Intelligence (AI)
+- Artificial Intelligence & AI Engineering
 - Generative AI
-- AI Engineering
 - Large Language Models (LLMs)
 - AI-Driven Application Architecture
-- Intelligent Enterprise Solutions
+- LLM-Powered Enterprise Applications
+- Intelligent Automation
 - AI Integration Patterns
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI Systems
 - AI System Design
 
-My goal is to bridge the gap between modern AI capabilities and real-world enterprise software architecture.
+**Vision:** Bridging modern AI capabilities with real-world enterprise software architecture.
 
 ---
 
 ## ☁️ Cloud & Software Architecture
 
-Designing scalable, maintainable, and resilient software systems with a strong focus on modern cloud architecture.
+Designing modern software systems with an emphasis on scalability, resilience, security, and long-term maintainability.
 
-**Areas of Expertise**
+**Architecture & Engineering**
 
-- Software Architecture
-- Cloud Architecture
+- Software & Enterprise Architecture
 - Cloud-Native Architecture
-- Enterprise Application Architecture
-- System Design
 - Distributed Systems
 - Microservices Architecture
 - Event-Driven Architecture
-- Scalability & Resilience
-- API Design
+- Domain-Driven Design (DDD)
+- Clean Architecture
+- API-First Design
+- System Design
+- Scalability & High Availability
 
 ---
 
-## ⚙️ Engineering Technologies
+## ⚙️ Technology Stack
 
-\<div align="center">
+<div align="center">
 
 ### Backend Engineering
 
-\<img src="[https://skillicons.dev/icons?i=cs,dotnet](https://skillicons.dev/icons?i=cs,dotnet)" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet" alt="Backend Technologies" />
 
-\<br/>\<br/>
+<br/><br/>
 
 ### Frontend Engineering
 
-\<img src="[https://skillicons.dev/icons?i=angular,typescript](https://skillicons.dev/icons?i=angular,typescript)" />
+<img src="https://skillicons.dev/icons?i=angular,typescript" alt="Frontend Technologies" />
 
-\<br/>\<br/>
+<br/><br/>
 
-### Cloud & Distributed Systems
+### Cloud & Infrastructure
 
-\<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,azure" alt="Cloud Technologies" />
 
-\</div>
+</div>
 
 ---
 
-## 🏗️ Software Engineering Principles
+## 🏗️ Engineering Principles
+
+I believe sustainable software systems are built on strong architectural foundations.
 
 - Clean Architecture
 - Domain-Driven Design (DDD)
@@ -117,82 +137,90 @@ Designing scalable, maintainable, and resilient software systems with a strong f
 - Separation of Concerns
 - Modular Architecture
 - Microservices
-- API-First Design
-- System Design
-- Maintainability
-- Reliability
-- Scalability
+- Event-Driven Design
+- API-First Development
+- High Cohesion & Loose Coupling
+- Reliability & Resilience
+- Maintainability & Scalability
 
 ---
 
 ## 🎯 Current Professional Direction
 
-My focus is evolving toward four interconnected engineering disciplines:
+My professional journey is increasingly focused on four interconnected disciplines.
 
-**01 — AI-Driven Software Architecture**
+### 01. AI-Driven Software Architecture
 
 Designing intelligent enterprise systems and integrating AI capabilities into modern software architectures.
 
-**02 — Cloud-Native Architecture**
+### 02. Cloud-Native Architecture
 
-Building scalable, resilient, and cloud-ready applications and platforms.
+Building scalable, resilient, distributed, and cloud-ready applications.
 
-**03 — Generative AI Engineering**
+### 03. Generative AI Engineering
 
-Exploring LLM-powered applications and practical AI engineering patterns.
+Exploring LLM-powered applications, intelligent agents, and practical AI engineering patterns.
 
-**04 — Distributed Systems**
+### 04. Distributed Systems
 
-Designing reliable systems that can scale, evolve, and operate across distributed environments.
+Architecting reliable systems that can scale, evolve, and operate across distributed environments.
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-\</div>
+</div>
 
 ---
 
 ## 💡 Engineering Philosophy
 
-> Great software is not just about writing code. It's about making the right architectural decisions.
+<div align="center">
 
-I believe the future of enterprise software lies in combining:
+### "Great software is not just about writing code. It's about making the right architectural decisions."
+
+</div>
+
+I believe the future of enterprise software lies in the convergence of:
 
 **AI Intelligence + Cloud Architecture + Strong Engineering Principles**
 
-My goal is to design systems that are intelligent, scalable, maintainable, and capable of solving meaningful business challenges.
+My goal is to design intelligent systems that solve meaningful business challenges while remaining scalable, maintainable, secure, and resilient.
 
 ---
 
 ## 📫 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+I'm always interested in discussing software architecture, AI engineering, cloud technologies, and the future of intelligent enterprise systems.
 
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+<br/>
 
-\<br/>\<br/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<br/><br/>
 
 **Architecting Intelligent Systems · Building for Scale · Engineering the Future**
 
-\</div>
+<br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=6366F1" alt="Profile Views" />
 
-\<div align="center">
-
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=6366F1](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=6366F1)" />
-
-\</div>
+</div>
