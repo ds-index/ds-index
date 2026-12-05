@@ -1,491 +1,198 @@
 # 👋 Hi, I'm Arman
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&pause=1000&color=4F46E5&center=true&vCenter=true&width=950&lines=.NET+%26+Golang+Backend+Engineer;Software+Architecture+%26+System+Design;Platform+Engineering+%26+Distributed+Systems" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1200&color=6366F1&center=true&vCenter=true&width=900&lines=AI-Driven+Software+Architecture;Cloud-Native+Enterprise+Solutions;Generative+AI+%26+Intelligent+Systems;Distributed+Systems+%26+System+Design](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=26\&pause=1200\&color=6366F1\&center=true\&vCenter=true\&width=900\&lines=AI-Driven+Software+Architecture;Cloud-Native+Enterprise+Solutions;Generative+AI+%26+Intelligent+Systems;Distributed+Systems+%26+System+Design)" />
 
-<br><br>
+\<br/>
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,go,postgres,mongodb,redis,docker,kubernetes,terraform,azure,git" />
+**AI-Driven Software Architect | Cloud-Native Solutions | Enterprise AI Engineering | Distributed Systems**
 
-<br><br>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+\<img src="[https://img.shields.io/badge/Software_Architecture-6366F1?style=for-the-badge&logo=blueprint&logoColor=white](https://img.shields.io/badge/Software_Architecture-6366F1?style=for-the-badge\&logo=blueprint\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Artificial_Intelligence-0EA5E9?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-0EA5E9?style=for-the-badge\&logo=openai\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Cloud_Architecture-0F766E?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud_Architecture-0F766E?style=for-the-badge\&logo=icloud\&logoColor=white)" />
 
-</div>
-
-</div>
+\</div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Backend Engineer** focused on **.NET and Golang**, with a strong interest in **software architecture, distributed systems, and platform engineering**.
+I'm a **Software Architect** focused on designing and building intelligent, scalable, and cloud-native enterprise software solutions.
 
-My main engineering focus is designing and building backend systems that are:
+My engineering background combines software architecture, enterprise application development, backend and frontend engineering, and distributed systems.
 
-* Scalable
-* Maintainable
-* Reliable
-* Observable
-* Resilient
-* Production-ready
+My current professional direction is centered around the intersection of **Artificial Intelligence, Cloud Computing, and Software Architecture**.
 
-I'm currently going deeper into **Platform Engineering and Distributed Systems**, exploring how software, infrastructure, and engineering platforms come together to support reliable systems at scale.
+I'm particularly interested in architecting systems that bring AI capabilities into enterprise environments while maintaining scalability, reliability, security, and long-term maintainability.
 
-I'm also **actively learning and going deeper into AI Infrastructure**, with a focus on understanding the infrastructure and distributed systems behind modern AI workloads.
-
-> **Backend Engineering → Software Architecture → Distributed Systems → Platform Engineering**
+I enjoy working across the software architecture lifecycle — from system design and architectural decisions to engineering implementation and production-ready solutions.
 
 ---
 
-## 🧠 Engineering Focus
+## 🧠 Core Expertise
 
-```yaml
-primary_focus:
-  - Backend Engineering
-  - Software Architecture
-  - System Design
-  - Distributed Systems
-  - Platform Engineering
+\<div align="center">
 
-primary_languages:
-  - C#
-  - Go
+| Area                       | Focus                                   |
+| :------------------------- | :-------------------------------------- |
+| 🏗️ Software Architecture  | Enterprise Architecture, System Design  |
+| 🤖 Artificial Intelligence | AI Engineering, Intelligent Systems     |
+| ☁️ Cloud Architecture      | Cloud-Native & Scalable Solutions       |
+| 🧬 Generative AI           | LLM-Based Applications & AI Integration |
+| 🌐 Distributed Systems     | Microservices, Scalability & Resilience |
 
-primary_backend_stack:
-  - .NET
-  - ASP.NET Core
-  - REST APIs
-  - gRPC
-  - Entity Framework Core
-  - Dapper
-  - LINQ
-
-software_architecture:
-  - Clean Architecture
-  - Domain-Driven Design
-  - SOLID Principles
-  - Design Patterns
-  - Modular Monoliths
-  - Microservices
-  - CQRS
-  - Event-Driven Architecture
-  - Distributed Systems
-  - System Design
-
-primary_database:
-  - SQL Server
-
-additional_databases:
-  - PostgreSQL
-  - MongoDB
-  - Redis
-
-platform_engineering:
-  - Kubernetes
-  - Docker
-  - CI/CD
-  - Infrastructure as Code
-  - Cloud Platforms
-  - Observability
-  - Automation
-  - Developer Platforms
-
-cloud:
-  - Microsoft Azure
-
-currently_deepening:
-  - Distributed Systems
-  - Platform Engineering
-  - System Design
-  - Cloud-Native Architecture
-  - AI Infrastructure
-```
+\</div>
 
 ---
 
-# 🏗️ Software Architecture & Engineering
+## 🤖 AI & Generative AI
 
-One of my main interests is **software architecture** — understanding how to design systems that remain maintainable and reliable as they grow.
+Exploring the architecture and engineering of intelligent software systems.
 
-### Architecture
+**Areas of Focus**
 
-* Clean Architecture
-* Domain-Driven Design
-* SOLID Principles
-* Design Patterns
-* Modular Architecture
-* Layered Architecture
-* Modular Monoliths
-* Microservices
-* CQRS
-* Event-Driven Architecture
-* API Design
-* System Design
+- Artificial Intelligence (AI)
+- Generative AI
+- AI Engineering
+- Large Language Models (LLMs)
+- AI-Driven Application Architecture
+- Intelligent Enterprise Solutions
+- AI Integration Patterns
+- AI System Design
 
-### Engineering Principles
-
-* Separation of Concerns
-* Dependency Inversion
-* Loose Coupling
-* High Cohesion
-* Maintainability
-* Testability
-* Scalability
-* Reliability
-* Resilience
-* Observability
-
-I'm particularly interested in the transition from **well-designed software architecture** to **large-scale distributed systems**.
+My goal is to bridge the gap between modern AI capabilities and real-world enterprise software architecture.
 
 ---
 
-# ⚡ Backend Engineering
+## ☁️ Cloud & Software Architecture
 
-My primary development focus is backend engineering with **.NET and Golang**.
+Designing scalable, maintainable, and resilient software systems with a strong focus on modern cloud architecture.
 
-### .NET
+**Areas of Expertise**
 
-* C#
-* .NET
-* ASP.NET Core
-* ASP.NET Core Web API
-* Minimal APIs
-* Entity Framework Core
-* Dapper
-* LINQ
-* ASP.NET Core Identity
-* REST API Design
-* gRPC
-* Background Services
-
-### Golang
-
-* Go
-* Goroutines & Channels
-* Concurrency
-* Context Management
-* REST APIs
-* gRPC
-* Backend Services
-* Concurrent Services
-* Distributed Service Development
-
-### Backend Engineering Interests
-
-* High-performance APIs
-* Service-oriented architectures
-* Asynchronous processing
-* Background workers
-* Distributed communication
-* Caching
-* Resilience
-* Fault tolerance
-* Observability
-* Performance optimization
+- Software Architecture
+- Cloud Architecture
+- Cloud-Native Architecture
+- Enterprise Application Architecture
+- System Design
+- Distributed Systems
+- Microservices Architecture
+- Event-Driven Architecture
+- Scalability & Resilience
+- API Design
 
 ---
 
-# 🌐 Distributed Systems
+## ⚙️ Engineering Technologies
 
-I'm currently going deeper into **Distributed Systems** and the engineering challenges that appear when applications evolve from individual services into distributed platforms.
+\<div align="center">
 
-### Areas I'm Exploring
+### Backend Engineering
 
-* Distributed communication
-* Service-to-service communication
-* gRPC
-* Message-driven systems
-* Event-driven architecture
-* Asynchronous processing
-* Distributed caching
-* Data consistency
-* Fault tolerance
-* Failure handling
-* Retries & timeouts
-* Idempotency
-* Scalability
-* Availability
-* Resilience
-* Observability
-* Distributed tracing
+\<img src="[https://skillicons.dev/icons?i=cs,dotnet](https://skillicons.dev/icons?i=cs,dotnet)" />
 
-I'm especially interested in understanding:
+\<br/>\<br/>
 
-> **How distributed systems fail, how they recover, and how they scale.**
+### Frontend Engineering
+
+\<img src="[https://skillicons.dev/icons?i=angular,typescript](https://skillicons.dev/icons?i=angular,typescript)" />
+
+\<br/>\<br/>
+
+### Cloud & Distributed Systems
+
+\<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" />
+
+\</div>
 
 ---
 
-# ☁️ Platform Engineering
+## 🏗️ Software Engineering Principles
 
-A major part of my current engineering journey is **Platform Engineering**.
-
-I'm interested in building platforms and infrastructure that make it easier for engineering teams to **develop, deploy, operate, and scale software reliably**.
-
-### Platform Engineering
-
-* Kubernetes
-* Docker
-* CI/CD
-* Infrastructure as Code
-* Developer Platforms
-* Internal Developer Platforms
-* Deployment Automation
-* Service Configuration
-* Secrets Management
-* Observability
-* Infrastructure Automation
-* Cloud-Native Architecture
-
-### DevOps & Infrastructure
-
-* GitHub Actions
-* Azure DevOps
-* Docker
-* Kubernetes
-* Terraform
-* CI/CD Pipelines
-* Containerized Applications
-* Cloud Infrastructure
-* Infrastructure Automation
-
-My focus is gradually moving from simply **deploying applications** toward understanding and building the **platforms that run those applications**.
+- Clean Architecture
+- Domain-Driven Design (DDD)
+- SOLID Principles
+- Design Patterns
+- Separation of Concerns
+- Modular Architecture
+- Microservices
+- API-First Design
+- System Design
+- Maintainability
+- Reliability
+- Scalability
 
 ---
 
-# 🗄️ Database Engineering
+## 🎯 Current Professional Direction
 
-### 🥇 Primary Database
+My focus is evolving toward four interconnected engineering disciplines:
 
-**Microsoft SQL Server**
+**01 — AI-Driven Software Architecture**
 
-My primary database experience and focus is around **SQL Server**, including:
+Designing intelligent enterprise systems and integrating AI capabilities into modern software architectures.
 
-* Relational Database Design
-* Query Optimization
-* Indexing
-* Transactions
-* Stored Procedures
-* Database Performance
-* Data Modeling
-* Entity Framework Core
-* Dapper
-* SQL Optimization
+**02 — Cloud-Native Architecture**
 
-### 🔹 Additional Technologies
+Building scalable, resilient, and cloud-ready applications and platforms.
 
-I also work with and explore:
+**03 — Generative AI Engineering**
 
-* PostgreSQL
-* MongoDB
-* Redis
+Exploring LLM-powered applications and practical AI engineering patterns.
 
-These technologies are secondary to my primary focus on **SQL Server and relational database engineering**.
+**04 — Distributed Systems**
+
+Designing reliable systems that can scale, evolve, and operate across distributed environments.
 
 ---
 
-# 🤖 AI Infrastructure — Currently Learning
+## 📊 GitHub Activity
 
-I'm currently **learning and going deeper into AI Infrastructure**.
+\<div align="center">
 
-This is an evolving area of my engineering journey rather than my primary specialization today.
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
 
-I'm particularly interested in understanding how modern AI workloads are **deployed, served, scaled, and operated in production environments**.
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-### Currently Exploring
+\<br/>\<br/>
 
-* AI Infrastructure
-* ML Infrastructure
-* GPU Infrastructure
-* Model Serving
-* Inference Systems
-* Distributed AI Workloads
-* AI Platforms
-* Kubernetes for AI workloads
-* Containerized AI workloads
-* Scalable inference
-* AI workload orchestration
-* Observability for AI systems
+\<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
 
-My goal is to build a strong understanding of the infrastructure layer behind modern AI systems and eventually connect this knowledge with my background in:
-
-**Backend Engineering + Distributed Systems + Platform Engineering**
+\</div>
 
 ---
 
-# 🛠️ Technology Stack
+## 💡 Engineering Philosophy
 
-<div align="center">
+> Great software is not just about writing code. It's about making the right architectural decisions.
 
-### Languages
+I believe the future of enterprise software lies in combining:
 
-<img src="https://skillicons.dev/icons?i=cs,go,typescript" />
+**AI Intelligence + Cloud Architecture + Strong Engineering Principles**
 
-<br><br>
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=dotnet" />
-
-<br><br>
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" />
-
-<br><br>
-
-### Cloud & Platform
-
-<img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,terraform" />
-
-<br><br>
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions" />
-
-</div>
+My goal is to design systems that are intelligent, scalable, maintainable, and capable of solving meaningful business challenges.
 
 ---
 
-# 🧭 My Engineering Path
+## 📫 Let's Connect
 
-```text
-                Software Engineering
-                         │
-                         ▼
-                 Backend Engineering
-                         │
-                ┌────────┴────────┐
-                │                 │
-              .NET               Go
-                │                 │
-                └────────┬────────┘
-                         │
-                         ▼
-               Software Architecture
-                         │
-                System Design & DDD
-                         │
-                         ▼
-                Distributed Systems
-                         │
-                         ▼
-                Platform Engineering
-                         │
-             ┌───────────┴───────────┐
-             │                       │
-         Kubernetes              Cloud / IaC
-             │                       │
-             └───────────┬───────────┘
-                         │
-                         ▼
-                  AI Infrastructure
-                    (Learning)
-```
+\<div align="center">
+
+\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+**Architecting Intelligent Systems · Building for Scale · Engineering the Future**
+
+\</div>
 
 ---
 
-# 🎯 Current Direction
+\<div align="center">
 
-My current engineering direction is centered around four connected areas:
+\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=6366F1](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=6366F1)" />
 
-### 01 — Backend Engineering
-
-Building reliable and maintainable backend services using **.NET and Golang**.
-
-### 02 — Software Architecture
-
-Designing systems using strong architectural principles, patterns, and engineering practices.
-
-### 03 — Distributed Systems & Platform Engineering
-
-Understanding how large-scale systems operate and building platforms that make them easier to deploy, operate, and scale.
-
-### 04 — AI Infrastructure
-
-Learning and going deeper into the infrastructure required to run **modern AI workloads at scale**.
-
----
-
-# 🚀 What I'm Building Toward
-
-* 🔹 Production-grade backend systems
-* 🔹 Scalable software architectures
-* 🔹 Distributed systems
-* 🔹 Cloud-native platforms
-* 🔹 Kubernetes-based platforms
-* 🔹 Internal Developer Platforms
-* 🔹 Infrastructure automation
-* 🔹 Reliable deployment systems
-* 🔹 Observable and resilient services
-* 🔹 AI infrastructure
-* 🔹 Distributed AI workloads
-
----
-
-# 📚 2026 Learning Goals
-
-* 🚀 Deepen **.NET backend engineering**
-* 🚀 Become stronger with **Golang**
-* 🚀 Deepen knowledge of **Software Architecture**
-* 🚀 Master **Distributed Systems concepts**
-* 🚀 Build stronger **System Design** skills
-* 🚀 Go deeper into **Platform Engineering**
-* 🚀 Master **Kubernetes**
-* 🚀 Improve **Terraform & Infrastructure as Code**
-* 🚀 Build production-grade **CI/CD platforms**
-* 🚀 Strengthen **Cloud Architecture**
-* 🚀 Learn more about **AI Infrastructure**
-* 🚀 Explore **GPU infrastructure and model serving**
-* 🚀 Understand scalable **AI inference systems**
-
----
-
-# 💡 Engineering Philosophy
-
-> **Don't just build the service. Understand the system around it.**
-
-I enjoy learning how software behaves under:
-
-**Scale → Failure → Concurrency → Distribution → Automation**
-
-And I believe strong engineering comes from understanding both sides of the equation:
-
-**Software Architecture + Infrastructure**
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="mailto:ds.limited.ar@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/ds-index">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/arman-ds-b3b967291">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br><br>
-
-**Always learning. Always building. Going deeper into systems.**
-
-</div>
-
----
-
-<div align="center">
-
-### 🧩
-
-**Backend Engineering · Software Architecture · Distributed Systems · Platform Engineering**
-
-</div>
+\</div>
